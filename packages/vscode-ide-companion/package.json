@@ -7,7 +7,7 @@
   "icon": "assets/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dipankar/dial-coder.git",
+    "url": "https://github.com/tokenshore/dial-coder.git",
     "directory": "packages/vscode-ide-companion"
   },
   "engines": {

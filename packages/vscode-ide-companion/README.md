@@ -1,6 +1,6 @@
 # Dial Coder Companion
 
-The Dial Coder Companion extension seamlessly integrates [Dial Coder](https://github.com/dipankar/dial-coder). This extension is compatible with both VS Code and VS Code forks.
+The Dial Coder Companion extension seamlessly integrates [Dial Coder](https://github.com/tokenshore/dial-coder). This extension is compatible with both VS Code and VS Code forks.
 
 # Features
 
@@ -21,4 +21,4 @@ To use this extension, you'll need:
 
 # Terms of Service and Privacy Notice
 
-By installing this extension, you agree to the [Terms of Service](https://github.com/dipankar/dial-coder/blob/main/docs/tos-privacy.md).
+By installing this extension, you agree to the [Terms of Service](https://github.com/tokenshore/dial-coder/blob/main/docs/tos-privacy.md).

@@ -34,7 +34,7 @@ git --version
 
 ```bash
 # Clone the repository
-git clone https://github.com/dipankar/dial-coder.git
+git clone https://github.com/tokenshore/dial-coder.git
 cd dial-coder
 
 # Install dependencies

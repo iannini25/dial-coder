@@ -24,13 +24,13 @@
     "mcp",
     "model-context-protocol"
   ],
-  "homepage": "https://github.com/dipankar/dial-coder#readme",
+  "homepage": "https://github.com/tokenshore/dial-coder#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dipankar/dial-coder.git"
+    "url": "git+https://github.com/tokenshore/dial-coder.git"
   },
   "bugs": {
-    "url": "https://github.com/dipankar/dial-coder/issues"
+    "url": "https://github.com/tokenshore/dial-coder/issues"
   },
   "engines": {
     "node": ">=20.0.0"

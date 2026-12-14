@@ -4,7 +4,7 @@
 
 [![npm version](https://img.shields.io/npm/v/@dial-coder/cli.svg)](https://www.npmjs.com/package/@dial-coder/cli)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](./LICENSE)
-[![CI](https://github.com/dipankar/dial-coder/actions/workflows/ci.yml/badge.svg)](https://github.com/dipankar/dial-coder/actions/workflows/ci.yml)
+[![CI](https://github.com/tokenshore/dial-coder/actions/workflows/ci.yml/badge.svg)](https://github.com/tokenshore/dial-coder/actions/workflows/ci.yml)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 
 **Think. Review. Code. Safely.**
@@ -52,13 +52,13 @@ npx @dial-coder/cli
 ### Docker
 
 ```bash
-docker run --rm -it ghcr.io/dipankar/dial-coder:latest
+docker run --rm -it ghcr.io/tokenshore/dial-coder:latest
 ```
 
 ### From source
 
 ```bash
-git clone https://github.com/dipankar/dial-coder.git
+git clone https://github.com/tokenshore/dial-coder.git
 cd dial-coder
 npm install
 npm run build

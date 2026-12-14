@@ -11,14 +11,14 @@
     "orchestration",
     "multi-agent"
   ],
-  "homepage": "https://github.com/dipankar/dial-coder#readme",
+  "homepage": "https://github.com/tokenshore/dial-coder#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dipankar/dial-coder.git",
+    "url": "git+https://github.com/tokenshore/dial-coder.git",
     "directory": "packages/core"
   },
   "bugs": {
-    "url": "https://github.com/dipankar/dial-coder/issues"
+    "url": "https://github.com/tokenshore/dial-coder/issues"
   },
   "type": "module",
   "main": "dist/index.js",
