@@ -56,10 +56,10 @@ describe('SessionMemory', () => {
     expect(session.getTaskInfo()).toBeNull();
 
     const task: TaskInfo = {
-      originalRequest: 'Add unit tests for SessionMemory',
+      originalPrompt: 'Add unit tests for SessionMemory',
       interpretedGoal: 'Cover SessionMemory lifecycle and persistence',
-      acceptanceCriteria: ['initialize creates dirs', 'complete saves summary'],
-      constraints: ['Use temp directory'],
+      filesTouched: ['packages/core/src/memory/session-memory.ts'],
+      scope: ['memory'],
     };
 
     session.setTask(task);
@@ -71,10 +71,10 @@ describe('SessionMemory', () => {
     await session.initialize();
 
     const task: TaskInfo = {
-      originalRequest: 'Fix auth bug',
+      originalPrompt: 'Fix auth bug',
       interpretedGoal: 'Fix auth token expiration check',
-      acceptanceCriteria: ['Token expiration handled'],
-      constraints: [],
+      filesTouched: ['src/auth.ts'],
+      scope: ['auth'],
     };
     session.setTask(task);
 
@@ -106,10 +106,10 @@ describe('SessionMemory', () => {
     await session.initialize();
 
     const task: TaskInfo = {
-      originalRequest: 'Implement cache',
+      originalPrompt: 'Implement cache',
       interpretedGoal: 'Add in-memory cache',
-      acceptanceCriteria: ['Cache hits work'],
-      constraints: [],
+      filesTouched: ['src/cache.ts'],
+      scope: ['cache'],
     };
     session.setTask(task);
     await session.complete();
